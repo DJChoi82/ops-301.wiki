@@ -9,3 +9,9 @@ Windows domain remotely controls a large number of computers in a same local net
 
 This topic is important as network admins will be controlling the domains.
 
+Class 3
+
+Active directory is microsofts management service for windows domain. It manages users, resources, applications, digital certificates, access, and rights. It supports users, groups, contact, computer, folders, printer, and OU. It uses protocols like LDAP, DNS, version of Kerberos. It uses a structure with domain, tree, and forest. 
+
+This topic is important as businesses can manage many computers from a central server. 
+
