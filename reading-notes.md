@@ -1,0 +1,11 @@
+Class 1
+
+Windows Server looks very similar to windows but it is used to manage computers, files, and services. It uses the same kernel and can run the same software. Windows server supports SMB direct. Windows server supports more ram than windows 10 (2tb vs 24tb). Windows server supports more physical CPUs. Windows server is more expensive and can cost up to $6,200.
+
+This topic is important as most larger businesses will probably use a server as a domain to control the other computers. 
+
+Class 2
+Windows domain remotely controls a large number of computers in a same local network or VPN. User accounts, passwords, and group policy settings are on the domain controller. Only Windows pro or enterprise can join a domain. Most home computers are not part of a domain but part of a workgroup. Computers on a workgroup doesn't have control over other computers. You can't leave a domain without local admin access or reinstalling windows. 
+
+This topic is important as network admins will be controlling the domains.
+
