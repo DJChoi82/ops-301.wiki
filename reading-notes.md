@@ -15,3 +15,8 @@ Active directory is microsofts management service for windows domain. It manages
 
 This topic is important as businesses can manage many computers from a central server. 
 
+Class 4
+
+Group policy has a lot of advanced settings. When used correctly can increase security of computers and help with attacks. GPO should be used to ensure the IT infrastructure is set up securely. GPO can have password policy, systems management, health check. GPOs are not immune to cyberattacks. 
+
+This topic is important as GPOs need to be setup to secure the computers. 
