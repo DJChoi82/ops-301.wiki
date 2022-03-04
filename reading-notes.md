@@ -20,3 +20,9 @@ Class 4
 Group policy has a lot of advanced settings. When used correctly can increase security of computers and help with attacks. GPO should be used to ensure the IT infrastructure is set up securely. GPO can have password policy, systems management, health check. GPOs are not immune to cyberattacks. 
 
 This topic is important as GPOs need to be setup to secure the computers. 
+
+Class 5
+
+Path Tuesday is when Microsoft releases large updates on second Tuesday of each month. Patches include security vulnerabilities patches. Critical security updates can happen anytime. 
+
+This is an important topic as IT professionals need to know when big updates come out. 
