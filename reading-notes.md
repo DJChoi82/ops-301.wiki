@@ -26,3 +26,9 @@ Class 5
 Path Tuesday is when Microsoft releases large updates on second Tuesday of each month. Patches include security vulnerabilities patches. Critical security updates can happen anytime. 
 
 This is an important topic as IT professionals need to know when big updates come out. 
+
+Class 6
+
+The OSI model is the 7 layers that computers use to communicate. The seven layers are physical, data link, network, transport, session, presentation, and application. 
+
+Wireshark is a tool to capture network packets. This tool lets you check your network traffic under a microscope. Wireshark can be used to troubleshoot networks with performance issues. Cybersecurity professionals can use to trace connections. 
