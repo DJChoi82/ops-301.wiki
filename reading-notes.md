@@ -32,3 +32,7 @@ Class 6
 The OSI model is the 7 layers that computers use to communicate. The seven layers are physical, data link, network, transport, session, presentation, and application. 
 
 Wireshark is a tool to capture network packets. This tool lets you check your network traffic under a microscope. Wireshark can be used to troubleshoot networks with performance issues. Cybersecurity professionals can use to trace connections. 
+
+Class 7
+
+NGINX is a software for web hosting, load balancing, media streaming, caching, reverse proxying. It can function as a mail server. NGINX goal was to create the fastest web server. NGINX is an open source software. 
