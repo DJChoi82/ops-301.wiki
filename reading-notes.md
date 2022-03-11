@@ -42,3 +42,7 @@ Class 8
 VirtualBox network can be connected to different networks and provides multiple network modes. Each VM can use up to 8 virtual network adapters. The different modes are not attached, NAT, NAT Network, bridged adapter, internal network, and host only adapter. Not attached is when it is used as if there is no network cable attached. NAT only gives access to the internet and the VM is not accessible from another machine. All VMs using NAT will get the same IP in its own isolated network. NAT network is similar to NAT except the machines on the NAT network can communicate with each other. Machines outside of the NAT network cannot communicate with the machines on the NAT network. Bridged adapter connects the machine to the network on the physical adapter. Other computers on the physical network can access the VM. Internal network is a network isolated from other networks, only the machines connected within the internal network can communicate with each other. Host-only adapter can only communicate with other VMs connected to the host only network.
 
 Class 9
+
+CIDR notation is a way of representing a CIDR block/range of IP addresses. 
+
+Network segmentation is when different parts of the network come together by bridges, switches or routers. You can create different zones and limit access to each other zones. Segmentation is better for security.
