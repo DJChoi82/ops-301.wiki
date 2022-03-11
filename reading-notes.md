@@ -46,3 +46,7 @@ Class 9
 CIDR notation is a way of representing a CIDR block/range of IP addresses. 
 
 Network segmentation is when different parts of the network come together by bridges, switches or routers. You can create different zones and limit access to each other zones. Segmentation is better for security.
+
+Class 10
+
+Site to site VPN is a connection between multiple networks. It is a private and protected traffic. 
