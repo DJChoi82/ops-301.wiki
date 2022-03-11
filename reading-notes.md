@@ -49,4 +49,4 @@ Network segmentation is when different parts of the network come together by bri
 
 Class 10
 
-Site to site VPN is a connection between multiple networks. It is a private and protected traffic. 
+Site to site VPN is a connection between multiple networks. It is a private and protected traffic. Remote access VPN is a temporary connection between two or more users and used for remote workers. 
