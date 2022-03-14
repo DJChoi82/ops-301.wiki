@@ -50,3 +50,7 @@ Network segmentation is when different parts of the network come together by bri
 Class 10
 
 Site to site VPN is a connection between multiple networks. It is a private and protected traffic. Remote access VPN is a temporary connection between two or more users and used for remote workers. Intranet-based site to site connects one or more lans to create a wan. Extranet based site to site used by two or more companies to share certain resources. 
+
+Class 11
+
+Nat allows multiple private IP addresses access to the the internet with one public ip address. NAT masks source port numbers. Nat provides privacy and eliminate address renumbering. Nat complicates tunneling protocols such as IPsec.
