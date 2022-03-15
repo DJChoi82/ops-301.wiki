@@ -54,3 +54,7 @@ Site to site VPN is a connection between multiple networks. It is a private and 
 Class 11
 
 Nat allows multiple private IP addresses access to the the internet with one public ip address. NAT masks source port numbers. Nat provides privacy and eliminate address renumbering. Nat complicates tunneling protocols such as IPsec.
+
+class 12
+
+RADIUS authenticates from requests from a client. Different authentication types are available.
