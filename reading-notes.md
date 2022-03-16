@@ -57,4 +57,4 @@ Nat allows multiple private IP addresses access to the the internet with one pub
 
 class 12
 
-RADIUS authenticates from requests from a client. Different authentication types are available.
+RADIUS authenticates from requests from a client. Client is 100% responsible for the request. Client send request to server and the server look in the authorize section to see if it recognize something. If it doesn't recognize it will do nothing. 
