@@ -58,3 +58,7 @@ Nat allows multiple private IP addresses access to the the internet with one pub
 class 12
 
 RADIUS authenticates from requests from a client. Client is 100% responsible for the request. Client send request to server and the server look in the authorize section to see if it recognize something. If it doesn't recognize it will do nothing. 
+
+class 13
+
+Port mirroring (SPAN) & TAP (Terminal Access Point) can be used to capture network traffic. SPAN forwards a copy of incoming and outgoing packets to another port. It is inexpensive and flexible but consumes a lot cpu resources. Network tap is a hardware device and passively captures traffic. It is expensive but captures all packets and no risk of dropped packets.
