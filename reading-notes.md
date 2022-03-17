@@ -62,3 +62,7 @@ RADIUS authenticates from requests from a client. Client is 100% responsible for
 class 13
 
 Port mirroring (SPAN) & TAP (Terminal Access Point) can be used to capture network traffic. SPAN forwards a copy of incoming and outgoing packets to another port. It is inexpensive and flexible but consumes a lot cpu resources. Network tap is a hardware device and passively captures traffic. It is expensive but captures all packets and no risk of dropped packets.
+
+Class 14
+
+Port scanners check for open, closed, or filtered ports. Port scanners are useful to diagnose network issues. Attacker can also use it to infiltrate a network. 
