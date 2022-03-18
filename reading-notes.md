@@ -69,4 +69,7 @@ Port scanners check for open, closed, or filtered ports. Port scanners are usefu
 
 Class 15
 
-OAuth is a protocol that allow authenticated access with a initial single logon. Released in 2010 and v2 released in 2912. With OAuth a user logon once and can access other websites with the first logon. 
+OAuth is a protocol that allow authenticated access with a initial single logon. Released in 2010 and v2 released in 2912. With OAuth a user logon once and can access other websites with the first logon. OAuth works by having multiple sites work together for authorization. OpenID is also for signoe sign on and uses authentication. 
+
+Authentication is for logon and authorization is what a user can do. Authorization code flow is when an authorization code is exchanged for a token. Authorization for PKCE is when is requires more security. Implicit flow with form post is for public clients that can't store client secrets. Client credentials flow is when the system authenticates/authorizes the app. Device authorization flow is when a link is used to authorize the device. Resource owner password flow is when credentials are needed.  
+
