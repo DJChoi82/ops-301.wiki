@@ -69,4 +69,4 @@ Port scanners check for open, closed, or filtered ports. Port scanners are usefu
 
 Class 15
 
-OAuth is a protocol that allow authenticated access with a initial single logon. Released in 2010 and v2 released in 2912. 
+OAuth is a protocol that allow authenticated access with a initial single logon. Released in 2010 and v2 released in 2912. With OAuth a user logon once and can access other websites with the first logon. 
