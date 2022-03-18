@@ -66,3 +66,7 @@ Port mirroring (SPAN) & TAP (Terminal Access Point) can be used to capture netwo
 Class 14
 
 Port scanners check for open, closed, or filtered ports. Port scanners are useful to diagnose network issues. Attacker can also use it to infiltrate a network. 
+
+Class 15
+
+OAuth is a protocol that allow authenticated access with a initial single logon. Released in 2010 and v2 released in 2912. 
